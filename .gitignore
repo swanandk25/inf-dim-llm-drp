@@ -1,2 +1,6 @@
 __pycache__/
 DMD/data/
+.venv/
+.vscode/
+.DS_Store
+DMD/testing.ipynb
